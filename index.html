@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html>
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Posicionamiento Web</title>
+ <style>
+*{
+ Margin: 0;
+ Padding: 0;
+ Box-sizing: border-box;
+ Font-family: ‘Segoe UI’, Tahoma, Geneva, Verdana, sans-serif;
+ }
+
+ Body {
+ Background-color: #f5f7fa;
+ Color: #333;
+ Line-height: 1.6;
+ }
+
+ .container {
+ Display: flex;
+ Min-height: 100vh;
+ }
+
+ .sidebar {
+ Width: 250px;
+ Background-color: #2c3e50;
+ Color: white;
+ Padding: 20px;
+ Display: flex;
+ Flex-direction: column;
+ }
+
+ .logo {
+ Text-align: center;
+ Margin-bottom: 30px;
+ Padding-bottom: 20px;
+ Border-bottom: 1px solid #34495e;
+ }
+
+ .logo h1 {
+ Font-size: 1.5rem;
+ Font-weight: 600;
+ }
+
+ .nav-buttons {
+ Display: flex;
+ Flex-direction: column;
+ Gap: 10px;
+ Margin-bottom: 30px;
+ }
+
+ .nav-btn {
+ Background-color: #34495e;
+ Border: none;
+ Color: white;
+ Padding: 12px 15px;
+ Text-align: left;
+ Border-radius: 5px;
+ Cursor: pointer;
+ Transition: background-color 0.3s;
+ Font-size: 1rem;
+ }
+
+ .nav-btn:hover {
+ Background-color: #1abc9c;
+ }
+
+ .nav-btn.active {
+ Background-color: #1abc9c;
+ }
+
+ .user-info {
+ Margin-top: auto;
+ Padding-top: 20px;
+ Border-top: 1px solid #34495e;
+ }
+
+ .user-info h3 {
+ Font-size: 1.1rem;
+ Margin-bottom: 10px;
+ }
+
+ .user-info p {
+ Font-size: 0.9rem;
+ Color: #bdc3c7;
+ }
+
+ .main-content {
+ Flex: 1;
+ Padding: 30px;
+ Display: flex;
+ Flex-direction: column;
+ }
+
+ .content-header {
+ Margin-bottom: 30px;
+ }
+
+ .content-header h2 {
+ Font-size: 1.8rem;
+ Color: #2c3e50;
+ Margin-bottom: 10px;
+ }
+
+ .content-header p {
+ Color: #7f8c8d;
+ }
+
+ .content-body {
+ Display: flex;
+ Flex-direction: column;
+ Gap: 30px;
+ }
+
+ .info-section {
+ Background-color: white;
+ Border-radius: 8px;
+ Padding: 25px;
+ Box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+ }
+
+ .info-section h3 {
+ Color: #2c3e50;
+ Margin-bottom: 15px;
+ Font-size: 1.4rem;
+ }
+
+ .info-section p {
+ Margin-bottom: 15px;
+ Color: #555;
+ }
+
+ .charts-container {
+ Display: grid;
+ Grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+ Gap: 20px;
+ }
+
+ .chart {
+ Background-color: white;
+ Border-radius: 8px;
+ Padding: 20px;
+ Box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+ Display: flex;
+ Flex-direction: column;
+ Align-items: center;
+ }
+
+ .chart h4 {
+ Margin-bottom: 15px;
+ Color: #2c3e50;
+ }
+
+ @media (max-width: 768px) {
+ .container {
+ Flex-direction: column;
+ }
+
+ .sidebar {
+ Width: 100%;
+ Padding: 15px;
+ }
+
+ .nav-buttons {
+ Flex-direction: row;
+ Overflow-x: auto;
+ Margin-bottom: 20px;
+ }
+
+	 .hidden {
+		 display: none;
+	 }
+
+ .nav-btn {
+ White-space: nowrap;
+ }
+ }
+ </style>
+</head>
+<body>
+ <div class="container">
+ <div class="sidebar">
+ <div class="logo">
+ <h1>POSICIONAMIENTO WEB</h1>
+ </div>
+ <div class="nav-buttons">
+ <button class="nav-btn active" data-target="seo">SEO</button>
+ <button class="nav-btn" data-target="sem">SEM</button>
+ <button class="nav-btn" data-target="visibilidad">VISIBILIDAD EN
+RESULTADOS</button>
+ </div>
+ <div class="user-info">
+ <h3>DATOS PERSONALES</h3>
+ <p>Usuario: Garcés Echeverría Viridiana</p>
+ <p>Fecha: 14/11/2025</p>
+ </div>
+ </div>
+
+ <div class="main-content">
+ <div class="content-header">
+ <h2 id="content-title">SEO – Optimización para Motores de Búsqueda</h2>
+ <p id="content-subtitle">Estrategias para mejorar el posicionamiento orgánico</p>
+ </div>
+
+ <div class="content-body">
+ <div id="seo" class="info-section">
+ <h3>¿Qué es el SEO?</h3>
+ <p>El SEO (Search Engine Optimization) es el proceso de mejorar la visibilidad de
+un sitio web en los resultados orgánicos de los diferentes buscadores.</p>
+ <p>El SEO se divide en dos grandes grupos: On-site y Off-site:</p>
+ <ul>
+ <li><strong>On-site:</strong> Se ocupa de la relevancia. Nos aseguraremos de
+que la web está optimizada para que el motor de búsqueda entienda lo principal, que es el
+contenido de la misma.</li>
+ <li><strong>Off-site:</strong> Se ocupa de la popularidad de la web en
+Internet. Son los factores externos que influyen en el posicionamiento de nuestra web.</li>
+ </ul>
+
+ <h3>Factores Clave del SEO</h3>
+ <div class="charts-container">
+ <div class="chart">
+ <h4>Optimización On-Page</h4>
+ <img src="opt.jpeg" width="300" height="240" alt=""/> </div>
+ <div class="chart">
+ <h4>Enlaces de Calidad</h4>
+ <img src="backlink.png" width="300" height="200" alt=""/> </div>
+ <div class="chart">
+ <h4>Experiencia de Usuario</h4>
+ <img src="time.jpeg" width="300" height="150" alt=""/> </div>
+ </div>
+ </div>
+
+ <div id="sem" class="info-section hidden">
+ <h3>¿Qué es el SEM?</h3>
+ <p>El SEM (Search Engine Marketing) se refiere a la gestión de publicidad en
+buscadores mediante campañas de pago por clic (PPC).</p>
+ <p>A diferencia del SEO, que se centra en resultados orgánicos, el SEM se enfoca
+en anuncios pagados que aparecen en las páginas de resultados de los motores de
+búsqueda.</p>
+
+ <h3>Componentes del SEM</h3>
+ <ul>
+ <li><strong>Investigación de palabras clave:</strong> Identificar los términos
+que los usuarios buscan.</li>
+ <li><strong>Creación de anuncios:</strong> Desarrollar textos atractivos y
+relevantes.</li>
+ <li><strong>Pujas y presupuestos:</strong> Establecer cuánto estás dispuesto
+a pagar por cada clic.</li>
+ <li><strong>Segmentación:</strong> Dirigir los anuncios a audiencias
+específicas.</li>
+ <li><strong>Análisis y optimización:</strong> Medir el rendimiento y ajustar las
+campañas.</li>
+ </ul>
+
+ <h3>Métricas de SEM</h3>
+ <div class="charts-container">
+ <div class="chart">
+ <h4>CTR (Click-Through Rate)</h4>
+ <img src="perclick.jpeg" width="300" height="200" alt=""/> </div>
+ <div class="chart">
+ <h4>CPC (Costo Por Clic)</h4>
+ <img src="cost.jpeg" width="300" height="150" alt=""/> </div>
+ <div class="chart">
+ <h4>Conversiones</h4>
+ <img src="conver.jpeg" width="300" height="200" alt=""/> </div>
+ </div>
+ </div>
+
+ <div id="visibilidad" class="info-section hidden">
+ <h3>Visibilidad en Resultados</h3>
+ <p>La visibilidad en resultados de búsqueda es una métrica que indica qué tan
+visible es un sitio web en las SERPs (Search Engine Results Pages) para un conjunto
+específico de palabras clave.</p>
+ <p>Una alta visibilidad significa que tu sitio aparece frecuentemente y en
+posiciones destacadas para términos relevantes en tu industria.</p>
+
+ <h3>Factores que Afectan la Visibilidad</h3>
+ <ul>
+ <li><strong>Posicionamiento en SERPs:</strong> Cuanto más arriba
+aparezcas, mayor será tu visibilidad.</li>
+ <li><strong>CTR (Click-Through Rate):</strong> El porcentaje de usuarios que
+hacen clic en tu resultado.</li>
+ <li><strong>Fragmentos destacados:</strong> Aparecer en los “featured
+snippets” aumenta significativamente la visibilidad.</li>
+ <li><strong>Resultados locales:</strong> Para negocios físicos, aparecer en el
+mapa de Google es crucial.</li>
+ </ul>
+
+ <h3>Métricas de Visibilidad</h3>
+ <div class="charts-container">
+ <div class="chart">
+ <h4>Posiciones Promedio</h4>
+ <img src="rank.jpeg" width="300" height="200" alt=""/> </div>
+ <div class="chart">
+ <h4>Impresiones</h4>
+ <img src="imp.png" width="300" height="150" alt=""/> </div>
+ <div class="chart">
+ <h4>Visibilidad Orgánica</h4>
+ <img src="visib.png" width="300" height="150" alt=""/> </div>
+ </div>
+ </div>
+ </div>
+ </div>
+ </div>
+ <script>
+ Document.addEventListener(‘DOMContentLoaded’, function() {
+ Const navButtons = document.querySelectorAll(‘.nav-btn’);
+ Const contentSections = document.querySelectorAll(‘.info-section’);
+ Const contentTitle = document.getElementById(‘content-title’);
+ Const contentSubtitle = document.getElementById(‘content-subtitle’);
+
+
+ Const sectionTitles = {
+ Seo: ‘SEO – Optimización para Motores de Búsqueda’,
+ Sem: ‘SEM – Marketing en Motores de Búsqueda’,
+ Visibilidad: ‘Visibilidad en Resultados de Búsqueda’
+ };
+
+ Const sectionSubtitles = {
+ Seo: ‘Estrategias para mejorar el posicionamiento orgánico’,
+ Sem: ‘Publicidad pagada en motores de búsqueda’,
+ Visibilidad: ‘Métricas y análisis de visibilidad en SERPs’
+ };
+
+ 
+ Function showSection(sectionId) {
+
+ contentSections.forEach(section => {
+ section.classList.add(‘hidden’);
+ });
+
+ 
+ Document.getElementById(sectionId).classList.remove(‘hidden’);
+
+
+ contentTitle.textContent = sectionTitles[sectionId];
+ contentSubtitle.textContent = sectionSubtitles[sectionId];
+
+
+ navButtons.forEach(button => {
+ if (button.getAttribute(‘data-target’) === sectionId) {
+ button.classList.add(‘active’);
+ } else {
+ Button.classList.remove(‘active’);
+ }
+ });
+ }
+
+
+ navButtons.forEach(button => {
+ button.addEventListener(‘click’, function() {
+ const targetSection = this.getAttribute(‘data-target’);
+ showSection(targetSection);
+ });
+ });
+
+
+ showSection(‘seo’);
+ });
+ </script>
+</body>
+</html>
